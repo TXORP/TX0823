@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Autour+One&display=swap');
+
+h1,
+h2{
+    font-family: "Autour One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+color: rgb(0, 0, 0);
+}
+
+img {
+    width: 100%;
+}
+
+.card-banner img{
+    
+    border-radius:50%;
+    max-width: 10rem;
+    overflow: hidden;
+}
+
+
+#art-cabecera{
+    
+
+    display: block;
+
+    justify-items: center;
+
+}
+
+main{
+    background-color: rgb(31, 109, 255);
+    max-width: 25rem;
+    margin-inline: auto;
+    padding: 1rem;
+    border-radius: 2rem;
+    margin-block: 2rem;
+
+}
+
+h1{
+        display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: 6rem;
+    
+}
+.card-banner {
+    display: inline;
+}
